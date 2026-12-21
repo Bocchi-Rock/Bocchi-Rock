@@ -2,12 +2,12 @@
 
 ### 💻 Developer | Student | Open-Source Enthusiast
 
-Welcome to my GitHub profile! I'm interested in software development, building useful applications, and exploring new technologies.
+Welcome to my GitHub profile! I'm passionate about software development, building useful applications, and exploring new technologies.
 
-- 🔭 Currently working on **[Lexicon](https://github.com/Bocchi-Rock/lexicon)**
-- 🌱 Learning and improving my development skills
-- 💡 Interested in web development and creative software projects
-- 📚 Always curious about learning something new
+- 🔭 Building projects and experimenting with new ideas
+- 🌱 Continuously learning and improving my development skills
+- 💡 Interested in full-stack development, automation, and AI
+- 🚀 Enjoy creating practical applications that solve real problems
 
 ---
 
@@ -15,25 +15,42 @@ Welcome to my GitHub profile! I'm interested in software development, building u
 
 ### Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css" alt="Languages" />
 </p>
 
 ### Frameworks & Libraries
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,flask" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,flask,fastapi,tauri,expo" alt="Frameworks and Libraries" />
 </p>
 
-### Tools & Platforms
+### Database & Platforms
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,cloudflare" alt="Database and Platforms" />
+</p>
+
+### Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development Tools" />
 </p>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+### 🏢 [BizMate AI](https://github.com/Bocchi-Rock/biz-mate)
+
+A business-management application designed to bring useful business tools together in one platform.
+
+**Technologies:**
+- TypeScript
+- FastAPI
+- Supabase
+- Gemini
+- React
 
 ### 📖 [Lexicon](https://github.com/Bocchi-Rock/lexicon)
 
@@ -47,26 +64,48 @@ A notebook-inspired dictionary web application designed to make vocabulary learn
 - 🎯 Vocabulary quizzes and mastery tracking
 - 📤 Import and export vocabulary
 
-**Built with:**
+**Technologies:**
 - React
 - Vite
 - Python
 - Flask
+- OpenAI API
+
+### 🤖 [LWKY.BOT](https://github.com/Bocchi-Rock/DiscordBot)
+
+A Discord bot featuring useful server-management and community tools.
+
+**Features:**
+- 🛡️ Moderation commands
+- 🎉 Giveaway functionality
+- 📊 Invite tracking
+- ⚙️ Utility commands
+
+**Technology:**
+- JavaScript
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Bocchi-Rock&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bocchi-Rock&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Bocchi-Rock&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bocchi-Rock&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Bocchi-Rock&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
 ## 🤝 Connect With Me
 
-- 🐙 GitHub: [@Bocchi-Rock](https://github.com/Bocchi-Rock)
+<p align="left">
+  <a href="https://github.com/Bocchi-Rock">
+    <img src="https://img.shields.io/badge/GitHub-Bocchi--Rock-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+</p>
 
 ---
 
@@ -75,5 +114,5 @@ A notebook-inspired dictionary web application designed to make vocabulary learn
 </p>
 
 <p align="center">
-  Thanks for visiting my profile! ⭐
+  ⭐ Thanks for visiting my profile! 
 </p>
