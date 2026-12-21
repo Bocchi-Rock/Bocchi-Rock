@@ -39,53 +39,6 @@ Welcome to my GitHub profile! I'm passionate about software development, buildin
 
 ---
 
-## 🚀 Featured Projects
-
-### 🏢 [BizMate AI](https://github.com/Bocchi-Rock/biz-mate)
-
-A business-management application designed to bring useful business tools together in one platform.
-
-**Technologies:**
-- TypeScript
-- FastAPI
-- Supabase
-- Gemini
-- React
-
-### 📖 [Lexicon](https://github.com/Bocchi-Rock/lexicon)
-
-A notebook-inspired dictionary web application designed to make vocabulary learning and organization easier.
-
-**Features:**
-- 🔍 Word and phrase lookup
-- 📖 Definitions and contextual explanations
-- 🔊 Pronunciation and phonetics
-- 📝 Personal vocabulary notebook
-- 🎯 Vocabulary quizzes and mastery tracking
-- 📤 Import and export vocabulary
-
-**Technologies:**
-- React
-- Vite
-- Python
-- Flask
-- OpenAI API
-
-### 🤖 [LWKY.BOT](https://github.com/Bocchi-Rock/DiscordBot)
-
-A Discord bot featuring useful server-management and community tools.
-
-**Features:**
-- 🛡️ Moderation commands
-- 🎉 Giveaway functionality
-- 📊 Invite tracking
-- ⚙️ Utility commands
-
-**Technology:**
-- JavaScript
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
