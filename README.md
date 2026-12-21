@@ -56,16 +56,15 @@ Welcome to my GitHub profile! I'm passionate about software development, buildin
 
 <p align="left">
   <a href="https://github.com/Bocchi-Rock">
-    <img src="https://img.shields.io/badge/GitHub-Bocchi--Rock-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-Bocchi--Rock-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>
-
----
-
-<p align="center">
-  <i>"Keep learning. Keep building. Keep creating."</i>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile! 
+  <a href="https://anilist.co/user/NotProtocol">
+    <img src="https://img.shields.io/badge/AniList-NotProtocol-02A9FF?style=for-the-badge&logo=anilist&logoColor=white" alt="AniList" />
+  </a>
+  <a href="https://www.instagram.com/senitha.20">
+    <img src="https://img.shields.io/badge/Instagram-senitha.20-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.youtube.com/@not_protocol">
+    <img src="https://img.shields.io/badge/YouTube-Not_Protocol-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
 </p>
